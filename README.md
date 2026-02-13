@@ -2,7 +2,7 @@
 
 An immersive underwater animation featuring interactive fish, rising bubbles, swaying seaweed, and beautiful parallax scrolling effects. Built with pure vanilla JavaScript, HTML5, and CSS3.
 
-![Ocean Scene Demo](demo.gif) <!-- Add your demo gif here -->
+![Ocean Scene Demo]:https://blueoceanic.netlify.app/
 
 ## ✨ Features
 
@@ -36,7 +36,7 @@ An immersive underwater animation featuring interactive fish, rising bubbles, sw
 
 ## 🎮 Demo
 
-**[Live Demo](#)** <!-- Add your GitHub Pages link -->
+**[Live Demo](#)** https://blueoceanic.netlify.app/
 
 ### Controls:
 - 🖱️ **Move Mouse** - Fish follow your cursor
